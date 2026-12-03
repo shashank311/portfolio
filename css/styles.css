@@ -168,7 +168,7 @@ footer {
 
 .contact-list {
   list-style-type: none;
-  padding: 0;
+  padding: auto;
 }
 
 .contact-list a {
