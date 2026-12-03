@@ -144,24 +144,6 @@ header {
   background: #A1C6D7;
 }
 
-/* Make the sections' backgrounds span the full browser width */
-.education,
-footer,
-.contact {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  box-sizing: border-box;
-}
-
-/* Keep the text from stretching too wide and staying readable */
-.education .content-wrap,
-footer .content-wrap,
-.contact .content-wrap {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
 
 /* Education
 ------------------------------------*/
